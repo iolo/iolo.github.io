@@ -17,9 +17,12 @@ tags: [ai, presentation]
 그렇게 세 번의 발표를 하고 나니 나름의 연대기가 되었다.
 
 ## 2024 — AI 시대를 준비하는 개발자를 위한 안내서
-*부제: AI 시대에는 개발자가 필요 없다며?*
+
+부제: AI 시대에는 개발자가 필요 없다며?
 
 [발표자료 보기](https://docs.google.com/presentation/d/1OiUm4Ew3jqEyr3WYLRzjw3NIfe9DyWuTDND4Fuq1bt8/edit)
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vT-LO_yzx7ufL8GGr75wQH8iU39QvufQb_WUenVfJrzIW1JKPlaB3Q3SB1yDEerYS_0uDYWDC_Yl2ac/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="960" height="569" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+
 
 ChatGPT와 GitHub Copilot을 비롯한 생성형 AI가 개발자들의 관심을 끌던 시기.
 
@@ -38,9 +41,11 @@ AI as a Tool. AI를 코딩 보조 도구 또는 페어 프로그래밍 파트너
 AI가 잘하는 일, 못하는 일, 그리고 하면 안 되는 일을 구분하고, 기존 개발 역량에 AI 활용 능력을 더하자는 것이 주된 메시지였다.
 
 ## 2025 — AI 시대를 살아가는 개발자를 위한 안내서
-*부제: 바이브 코딩의 빛과 그림자*
+
+부제: 바이브 코딩의 빛과 그림자
 
 [발표자료 보기](https://docs.google.com/presentation/d/1oiKIz99yLrOvf6naYuJqfRoGhCWRJcDVcR26_hETjio/edit)
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vSKw1K2lojXtDUpHsNIosFKaSW36VYUSBuKihhApMQol9okTqWGm3oGpRg5VDUnl5LiRlX5CdX0oDiv/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="960" height="569" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
 
 바이브 코딩이 화제가 되었다.
 
@@ -65,9 +70,11 @@ AI가 잘하는 일, 못하는 일, 그리고 하면 안 되는 일을 구분하
 AI에게 무엇을 시킬 것인가뿐 아니라, **AI가 무엇을 알고 있어야 하는가**가 중요해진 것이다.
 
 ## 2026 — AI 시대를 방황하는 개발자를 위한 안내서
-*부제: 플레이어에서 감독으로?*
+
+부제: 플레이어에서 감독으로?
 
 [발표자료 보기](https://docs.google.com/presentation/d/1Mpjd4cK5ovyhQ2Jf871JJTty8-izUpeyYPNPF4kLM70/edit)
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vQ_WZvV6yi52XhbHbNsae3nw9ebUJT2Wx-AfklsQBdDQcRkx--hy_T__w_MuNJ0OY6Ljl2Zg_lmEYHC/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="960" height="569" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
 
 올해의 주제는 랄프 루프(Ralph Loop)와 하네스 엔지니어링(Harness Engineering).
 
