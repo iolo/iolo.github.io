@@ -125,6 +125,6 @@ AI에게 무엇을 시킬 것인가뿐 아니라, **AI가 무엇을 알고 있�
 
 <figure>
   <img src="/files/hichhikers-dolphin.webp">
-  <figcaption>So long, and thanks for all the programmers!** 🐬</figcaption>
+  <figcaption>So long, and thanks for all the programmers! 🐬</figcaption>
 </figure>
 
