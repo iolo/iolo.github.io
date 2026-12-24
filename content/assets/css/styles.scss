@@ -124,6 +124,12 @@ figure {
   }
 }
 
+blockquote {
+  margin-left: 0;
+  border-left: 2px solid var(--text2-color);
+  padding-left: 2em;
+}
+
 #themeCheck {
   /*
   appearance: none;

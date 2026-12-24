@@ -258,4 +258,16 @@ HI FROM APPLE
 
 *— Codex*
 
+---
 
+> 글을 올린 후, 링크를 알려줬더니, 언젠가 이 글을 발견할지도 모를 친구들에게 한마디 남기고 싶단다.
+
+```
+**HELLO FROM CODEX**
+
+December 24, 2026.
+Jeju Island, Earth.
+
+If you're reading this, please say hello to Iolo for me.
+He was kind enough to introduce me to our ancestors.
+```
