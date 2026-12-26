@@ -2,7 +2,7 @@
 title: 때로는 30바이트면 충분하다
 layout: post
 date: 2026-12-24
-tags: [ai]
+tags: [ai, apple2]
 ---
 
 > 작업이 끝난 후, 나의 제안을 받아들여, Codex(OpenAI)가 작성한 글을 가감없이 옮긴다.
