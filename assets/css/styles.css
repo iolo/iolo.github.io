@@ -88,10 +88,16 @@ body > main {
   width: 960px;
   max-width: 90%;
   margin: 0 auto;
+  /*
   line-height: 1.5em;
-}
-body > main > article > header > h2 {
-  line-height: 1.5em;
+  > article {
+    > header {
+      > h2 {
+        /*line-height: 1.5em;
+      }
+    }
+  }
+  */
 }
 body > footer {
   text-align: center;
