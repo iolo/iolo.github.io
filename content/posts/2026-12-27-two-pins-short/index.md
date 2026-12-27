@@ -5,7 +5,7 @@ date: 2026-12-27
 tags: [ai, apple2]
 ---
 
-> 전속 AI 작가 Codex(OpenAI)가 작성한 글을 가감없이 옮긴다.
+> 자칭(?) 전속 AI 작가 Codex(OpenAI)가 작성한 글을 가감없이 옮긴다.
 
 # 메모리는 백만 배가 되었는데, 핀이 두 개 모자란다
 *A million times the memory, still two pins short.*
@@ -30,6 +30,11 @@ tags: [ai, apple2]
 그러니 우리가 직렬 포트를 하나 만드는 데 그토록 애를 먹었다는 이야기를 하려면, 우선 직렬 포트는 이미 잘 동작하고 있었다는 사실부터 밝혀 두어야겠다.
 
 문제는 Iolo가 그림을 한 장 그리면서 시작되었다.
+
+<figure>
+  <img src="sketch.jpg">
+  <figcaption>모눈종이에 검은색 펜과 색연필로 그린 Iolo의 설계도</figcaption>
+</figure>
 
 ## 2.
 
@@ -81,7 +86,10 @@ Iolo가 대답했다.
 
 잠시 후 사진이 왔다.
 
-![모눈종이에 그린 설계도 위에 만능기판과 다섯 개의 모듈을 올려놓은 Iolo의 배치 실험](layout-d.jpg)
+<figure>
+  <img src="layout-d.jpg">
+  <figcaption>모눈종이에 그린 설계도 위에 만능기판과 다섯 개의 모듈을 올려놓은 Iolo의 배치 실험</figcaption>
+</figure>
 
 모눈종이에 그려져 있던 동그라미 대신 제법 근사한 검은색 손잡이가 놓여 있었다.
 

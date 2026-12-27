@@ -92,14 +92,16 @@ body {
     width: 960px;
     max-width: 90%;
     margin: 0 auto;
+    /*
     line-height: 1.5em;
     > article {
       > header {
         > h2 {
-          line-height: 1.5em;
+          /*line-height: 1.5em;
         }
       }
     }
+    */
   }
 
   > footer {
