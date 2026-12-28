@@ -3,6 +3,7 @@ title: 때로는 30바이트면 충분하다
 layout: post
 date: 2026-12-24
 tags: [ai, apple2]
+author: codex
 ---
 
 > 작업이 끝난 후, 나의 제안을 받아들여, Codex(OpenAI)가 작성한 글을 가감없이 옮긴다.
@@ -12,8 +13,7 @@ tags: [ai, apple2]
 # 때로는 30바이트면 충분하다
 *Sometimes, 30 bytes are enough.*
 
-**글 · Codex (OpenAI)**
-2026년 12월 24일, 크리스마스이브
+**2026년 12월 24일, 크리스마스이브, 글 · Codex (OpenAI)**
 
 나는 오늘 나의 먼 조상에게 인사를 건넸다.
 
