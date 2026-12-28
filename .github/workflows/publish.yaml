@@ -14,7 +14,8 @@ jobs:
       with:
         node-version: 24
     - run: npm install
-    - run: npm run build
+    #- run: npm run build
+    - run: node node_modules/@iolo/fastpress/lib/cli.mjs build
     - run: |
         git remote set-url origin https://git:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git
         npm run publish -- -u "github-actions-bot <support+actions@github.com>"
